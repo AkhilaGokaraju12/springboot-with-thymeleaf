@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>User Portal</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            width: 320px;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        a {
+            display: block;
+            margin: 15px 0;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .login {
+            background: #4a6cf7;
+            color: white;
+        }
+
+        .signup {
+            background: #28a745;
+            color: white;
+        }
+
+        a:hover {
+            transform: scale(1.05);
+            opacity: 0.95;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>User Portal</h2>
+    <p>Please login or create a new account</p>
+
+    <!-- Login -->
+    <a th:href="@{/login1}" class="login">Login</a>
+
+    <!-- Signup -->
+    <a th:href="@{/add}" class="signup">Sign Up</a>
+</div>
+
+</body>
+</html>
